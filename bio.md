@@ -1,5 +1,4 @@
 # Bio
-
 Name: Aayushi Patel
 
 I am a student of AI and Data Analytics.
